@@ -1,0 +1,7 @@
+{
+  "repoURL": "https://github.com/BenHesketh21/gitops-promoter-demo",
+  "drySha": "a89ac6f2103d5b82716dbd642ad25b8bbbcd677b",
+  "commands": [
+    "helm template . --name-template staging-helm-guestbook --namespace staging --values ./demo-apps/guestbook/env/e2e/values.yaml --include-crds"
+  ]
+}
