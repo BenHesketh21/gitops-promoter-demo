@@ -1,0 +1,8 @@
+{
+  "repoURL": "https://github.com/BenHesketh21/gitops-promoter-demo",
+  "drySha": "a89ac6f2103d5b82716dbd642ad25b8bbbcd677b",
+  "author": "gitops-promoter-renovate-bot[bot] <239415342+gitops-promoter-renovate-bot[bot]@users.noreply.github.com>",
+  "date": "2026-07-18T07:14:24Z",
+  "subject": "chore(deps): update helm release argo-cd to v10.1.4 (#13302)",
+  "body": "Co-authored-by: gitops-promoter-renovate-bot[bot] <239415342+gitops-promoter-renovate-bot[bot]@users.noreply.github.com>\n"
+}
